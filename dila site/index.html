@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="Privora — Her şeyin kontrolü tek merkezde. Halkla ilişkiler ve reklam çalışmalarını planla, yönet ve ölç.">
+  <title>Privora — Her şeyin kontrolü tek merkezde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Privora ana sayfa"><span class="brand-mark">P.</span><span class="brand-name">Privora<span>Her şeyin kontrolü tek merkezde</span></span></a>
+      <button type="button" class="workspace-switch" aria-label="Çalışma alanı ayarlarını aç"><span class="workspace-avatar">P</span><span><strong>Privora İletişim</strong><small>Ajans çalışma alanı</small></span><span class="switch-arrow">⌄</span></button>
+      <p class="side-label">ÇALIŞMA ALANI</p>
+      <nav class="side-nav" aria-label="Ana gezinme">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Genel Bakış</button>
+        <button class="nav-item" data-view="campaigns"><span class="nav-icon">◉</span>Kampanyalar<span class="nav-count">8</span></button>
+        <button class="nav-item" data-view="press"><span class="nav-icon">▤</span>Basın Takibi<span class="nav-alert"></span></button>
+        <button class="nav-item" data-view="calendar"><span class="nav-icon">▦</span>İçerik Takvimi</button>
+        <button class="nav-item" data-view="media"><span class="nav-icon">◎</span>Medya Rehberi</button>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▥</span>Raporlar</button>
+      </nav>
+      <p class="side-label tools-label">YÖNETİM</p>
+      <nav class="side-nav">
+        <button class="nav-item" data-view="about" data-title="Hakkında"><span class="nav-icon">✳</span>Hakkında</button>
+        <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Ayarlar</button>
+        <button class="nav-item" data-view="help"><span class="nav-icon">?</span>Yardım merkezi</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="plan-card" id="plan"><div class="plan-top"><span>PRO PLAN</span><span>↗</span></div><strong>Ekibin çok iyi gidiyor!</strong><p>Aylık rapor kullanımının %68'i tamamlandı.</p><div class="plan-progress"><span></span></div><a href="#plan">Planı yönet <span>→</span></a></div>
+        <button class="profile-button"><span class="profile-avatar">DT</span><span><strong>Dila Torunoğlu</strong><small>İletişim Direktörü</small></span><span class="profile-more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Çalışma alanı</span><b>/</b><strong id="breadcrumb-current">Genel Bakış</strong></div>
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="global-search" type="search" placeholder="Kampanya, kişi veya haber ara..."><kbd>⌘ K</kbd></label>
+          <button class="top-icon help-button" aria-label="Yardım">?</button>
+          <button class="top-icon notification-button" aria-label="Bildirimler">♧<i></i></button>
+          <span class="top-divider"></span>
+          <button class="top-profile"><span class="profile-avatar">DT</span><span>Dila Torunoğlu</span><b>⌄</b></button>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="view-panel active" data-panel="overview">
+          <section class="command-hero">
+            <div class="command-copy">
+              <p class="command-overline"><span class="live-dot"></span> PRIVORA / İLETİŞİM MASASI <i>17.12.26</i></p>
+              <h1>Her şeyin<br><em>kontrolü tek merkezde.</em></h1>
+              <p>Kampanyalarını, medya ilişkilerini, içerik takvimini ve sonuçlarını<br>tek bir çalışma alanından planla ve yönet.</p>
+              <div class="command-actions"><button class="primary-button create-campaign"><span>＋</span> Yeni kampanya</button><button class="command-text-link" data-view-link="press">Bugünün yansımaları <span>↗</span></button></div>
+            </div>
+            <div class="signal-art" aria-label="Privora canlı marka sinyali">
+              <span class="signal-coordinate coordinate-one">41°00' N<br>28°58' E</span>
+              <span class="signal-coordinate coordinate-two">FREKANS<br>01 / 04</span>
+              <div class="signal-disc"><div class="signal-rings"></div><div class="signal-core"><span>ON</span><strong>AIR</strong><i></i></div><span class="signal-cross cross-one">＋</span><span class="signal-cross cross-two">＋</span></div>
+              <div class="signal-caption"><span>MARKA SİNYALİ</span><strong>AKTİF <i></i></strong></div>
+              <span class="signal-number">01</span>
+            </div>
+            <div class="command-ticker"><span class="ticker-live"><i></i> CANLI AKIŞ</span><span>BUGÜNÜN GÜNDEMİ</span><b>Nova lansmanı basında</b><span class="ticker-separator">✳</span><b>Fora Coffee yeni sezon yayında</b><span class="ticker-end">KAYNAKLAR: 142 <span>↗</span></span></div>
+          </section>
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-top"><span>AKTİF KAMPANYALAR</span><span class="metric-icon purple">◉</span></div><div class="metric-value">12 <span class="metric-change positive">↗  2 bu ay</span></div><div class="metric-foot"><span>Geçen aya göre</span><strong>+20%</strong></div><div class="sparkline purple-line"><svg viewBox="0 0 170 36" preserveAspectRatio="none"><path d="M1 30 C18 29 18 20 34 24 S52 29 68 18 S91 25 105 13 S130 20 145 9 S160 15 169 4" /></svg></div></article>
+            <article class="metric-card"><div class="metric-top"><span>TOPLAM ERİŞİM</span><span class="metric-icon blue">◌</span></div><div class="metric-value">2.4M <span class="metric-change positive">↗  18.6%</span></div><div class="metric-foot"><span>Son 30 günde</span><strong>+376K</strong></div><div class="sparkline blue-line"><svg viewBox="0 0 170 36" preserveAspectRatio="none"><path d="M1 28 C18 28 20 20 36 23 S55 16 70 21 S93 10 108 15 S127 7 143 11 S160 2 169 5" /></svg></div></article>
+            <article class="metric-card"><div class="metric-top"><span>MEDYA YANSIMASI</span><span class="metric-icon orange">▤</span></div><div class="metric-value">86 <span class="metric-change positive">↗  12.4%</span></div><div class="metric-foot"><span>Bu ayki yayın</span><strong>+11 haber</strong></div><div class="sparkline orange-line"><svg viewBox="0 0 170 36" preserveAspectRatio="none"><path d="M1 27 C16 22 21 29 37 19 S55 24 68 16 S88 22 103 11 S124 18 139 8 S158 12 169 3" /></svg></div></article>
+            <article class="metric-card sentiment-card"><div class="metric-top"><span>MARKA ALGISI</span><span class="metric-icon green">♡</span></div><div class="sentiment-content"><div class="sentiment-score">92<small>/100</small></div><div class="sentiment-ring"><span>ÇOK<br>OLUMLU</span></div></div><div class="metric-foot"><span>Olumlu mention</span><strong>↗ 8.2%</strong></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel performance-panel">
+              <div class="panel-heading"><div><p class="panel-kicker">PERFORMANS</p><h2>Erişim ve etkileşim</h2></div><div class="chart-controls"><span class="chart-legend"><i></i>Erişim</span><span class="chart-legend secondary"><i></i>Etkileşim</span><select aria-label="Grafik dönemi"><option value="30">Son 30 gün</option><option value="7">Son 7 gün</option><option value="year">Bu yıl</option></select></div></div>
+              <div class="chart-summary"><strong>2,4M</strong><span>toplam erişim</span><b>↗ %18,6</b><small>önceki döneme göre</small></div>
+              <div class="chart-wrap"><div class="chart-y-labels"><span>3M</span><span>2M</span><span>1M</span><span>0</span></div><div class="chart-area"><div class="chart-gridlines"><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 700 190" preserveAspectRatio="none" aria-label="Son 30 günlük erişim grafiği"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#795cf4" stop-opacity=".19"/><stop offset="100%" stop-color="#795cf4" stop-opacity="0"/></linearGradient></defs><path class="area-path" d="M0 148 C28 142 30 126 57 132 S87 148 111 116 S143 128 165 103 S190 119 218 91 S252 105 276 84 S309 101 332 75 S363 93 389 67 S419 76 443 53 S471 76 500 46 S529 67 552 39 S582 58 608 32 S643 45 665 20 S687 28 700 12 L700 190 L0 190 Z"/><path class="line-path" d="M0 148 C28 142 30 126 57 132 S87 148 111 116 S143 128 165 103 S190 119 218 91 S252 105 276 84 S309 101 332 75 S363 93 389 67 S419 76 443 53 S471 76 500 46 S529 67 552 39 S582 58 608 32 S643 45 665 20 S687 28 700 12"/><path class="line-path pale" d="M0 166 C30 163 37 153 65 160 S95 154 120 148 S151 157 177 138 S210 145 236 129 S268 139 295 117 S323 130 350 111 S381 122 405 101 S433 111 462 93 S492 105 517 84 S546 96 574 75 S600 86 628 64 S661 77 700 50"/></svg><div class="chart-x-labels"><span>18 Kas</span><span>23 Kas</span><span>28 Kas</span><span>03 Ara</span><span>08 Ara</span><span>13 Ara</span><span>17 Ara</span></div></div></div>
+              <div class="chart-bottom"><span>Veriler tüm aktif kampanyaları kapsar</span><button data-view-link="reports">Detaylı rapor <b>↗</b></button></div>
+            </section>
+
+            <section class="panel activity-panel">
+              <div class="panel-heading"><div><p class="panel-kicker">BUGÜNÜN AKIŞI</p><h2>Yaklaşan işler</h2></div><button class="more-button" aria-label="Daha fazla">···</button></div>
+              <div class="activity-list">
+                <article class="activity-item"><div class="activity-time"><strong>10:30</strong><span>BUGÜN</span></div><span class="activity-line purple-bg"></span><div class="activity-detail"><strong>Basın bülteni gönderimi</strong><p>Nova Teknoloji · Yeni ürün lansmanı</p><span class="activity-tag tag-purple">BASIN İLİŞKİLERİ</span></div></article>
+                <article class="activity-item"><div class="activity-time"><strong>13:00</strong><span>BUGÜN</span></div><span class="activity-line orange-bg"></span><div class="activity-detail"><strong>İçerik onayı bekleniyor</strong><p>Fora Coffee · Kış kampanyası</p><span class="activity-tag tag-orange">SOSYAL MEDYA</span></div></article>
+                <article class="activity-item"><div class="activity-time"><strong>15:30</strong><span>BUGÜN</span></div><span class="activity-line blue-bg"></span><div class="activity-detail"><strong>Medya buluşması</strong><p>Arvo Studio · 8 davetli gazeteci</p><span class="activity-tag tag-blue">ETKİNLİK</span></div></article>
+                <article class="activity-item"><div class="activity-time"><strong>09:00</strong><span>YARIN</span></div><span class="activity-line green-bg"></span><div class="activity-detail"><strong>Aylık performans raporu</strong><p>Vera Organics · Sunum toplantısı</p><span class="activity-tag tag-green">RAPORLAMA</span></div></article>
+              </div>
+              <button class="panel-bottom-link" data-view-link="calendar">Takvimi görüntüle <span>→</span></button>
+            </section>
+          </div>
+
+          <section class="panel campaigns-panel">
+            <div class="panel-heading"><div><p class="panel-kicker">PROJELERİN</p><h2>Aktif kampanyalar <span class="heading-count">08</span></h2></div><button class="panel-bottom-link view-campaigns" data-view-link="campaigns">Tüm kampanyalar <span>→</span></button></div>
+            <div class="table-wrap"><table><thead><tr><th>KAMPANYA</th><th>MÜŞTERİ</th><th>KANAL</th><th>BAŞLANGIÇ</th><th>DURUM</th><th>İLERLEME</th><th></th></tr></thead><tbody id="dashboard-campaign-body"></tbody></table></div>
+          </section>
+          <div class="dashboard-bottom">
+            <section class="panel mentions-panel"><div class="panel-heading"><div><p class="panel-kicker">MEDYA TAKİBİ</p><h2>Son marka yansımaları</h2></div><button data-view-link="press" class="panel-bottom-link">Tümünü gör <span>→</span></button></div><div class="mention-item"><span class="mention-logo logo-ek">EK</span><div><strong>“Nova, yeni nesil mobil deneyimini tanıttı”</strong><p>Ekonomist · 34 dk önce</p></div><span class="sentiment-pill">↗ Olumlu</span></div><div class="mention-item"><span class="mention-logo logo-web">W</span><div><strong>Fora Coffee'den sürdürülebilir paket hamlesi</strong><p>Marketing Türkiye · 2 saat önce</p></div><span class="sentiment-pill">↗ Olumlu</span></div><div class="mention-item"><span class="mention-logo logo-hb">H</span><div><strong>“Yerel markalar global sahnede”</strong><p>Hürriyet · 5 saat önce</p></div><span class="sentiment-pill neutral">— Nötr</span></div></section>
+            <section class="panel channel-panel"><div class="panel-heading"><div><p class="panel-kicker">KANAL DAĞILIMI</p><h2>Sesin nerede duyuluyor?</h2></div><button class="more-button" aria-label="Daha fazla">···</button></div><div class="channel-row"><div class="channel-symbol social">◎</div><div class="channel-info"><strong>Sosyal medya</strong><small>12 kampanya</small></div><strong class="channel-percent">42%</strong><div class="channel-track"><i style="width:42%;background:#7459e9"></i></div></div><div class="channel-row"><div class="channel-symbol press">▤</div><div class="channel-info"><strong>Basın & PR</strong><small>8 kampanya</small></div><strong class="channel-percent">28%</strong><div class="channel-track"><i style="width:28%;background:#49a9d8"></i></div></div><div class="channel-row"><div class="channel-symbol digital">↗</div><div class="channel-info"><strong>Dijital reklam</strong><small>6 kampanya</small></div><strong class="channel-percent">18%</strong><div class="channel-track"><i style="width:18%;background:#f29c62"></i></div></div><div class="channel-row"><div class="channel-symbol event">✳</div><div class="channel-info"><strong>Etkinlik & deneyim</strong><small>4 kampanya</small></div><strong class="channel-percent">12%</strong><div class="channel-track"><i style="width:12%;background:#52b89b"></i></div></div></section>
+          </div>
+        </section>
+
+        <section class="view-panel" data-panel="campaigns"><div class="page-title-row"><div><p class="date-line">PROJELERİN</p><h1>Kampanyalar</h1><p class="welcome-copy">Markaların için yürüttüğün tüm iletişim çalışmalarını tek yerden yönet.</p></div><button class="primary-button create-campaign"><span>＋</span> Yeni kampanya</button></div><div class="metric-grid compact-metrics"><article class="metric-card"><div class="metric-top"><span>TOPLAM KAMPANYA</span><span class="metric-icon purple">◉</span></div><div class="metric-value">26</div><div class="metric-foot"><span>Bu çeyrekte</span><strong>+4 yeni</strong></div></article><article class="metric-card"><div class="metric-top"><span>DEVAM EDEN</span><span class="metric-icon blue">↗</span></div><div class="metric-value">12</div><div class="metric-foot"><span>Aktif projeler</span><strong>4 müşteri</strong></div></article><article class="metric-card"><div class="metric-top"><span>TAMAMLANAN</span><span class="metric-icon green">✓</span></div><div class="metric-value">14</div><div class="metric-foot"><span>Bu yıl</span><strong>%96 başarı</strong></div></article><article class="metric-card"><div class="metric-top"><span>TOPLAM BÜTÇE</span><span class="metric-icon orange">₺</span></div><div class="metric-value">₺4,8M</div><div class="metric-foot"><span>Aktif projeler</span><strong>Plan dahilinde</strong></div></article></div><section class="panel campaigns-panel full-campaigns"><div class="panel-heading"><div><p class="panel-kicker">TÜM PROJELER</p><h2>Kampanya listesi</h2></div><div class="table-filter"><button class="status-filter active" data-status="Tümü">Tümü</button><button class="status-filter" data-status="Devam ediyor">Devam ediyor</button><button class="status-filter" data-status="Planlanıyor">Planlanıyor</button></div></div><div class="table-wrap"><table><thead><tr><th>KAMPANYA</th><th>MÜŞTERİ</th><th>KANAL</th><th>BAŞLANGIÇ</th><th>DURUM</th><th>İLERLEME</th><th></th></tr></thead><tbody id="campaign-table-body"></tbody></table></div></section></section>
+
+        <section class="view-panel" data-panel="press"><div class="page-title-row"><div><p class="date-line">MEDYA İZLEME</p><h1>Basın takibi</h1><p class="welcome-copy">Markaların hakkında çıkan haberleri ve konuşulma biçimini takip et.</p></div><button class="primary-button" id="export-press"><span>↓</span> Raporu dışa aktar</button></div><div class="metric-grid compact-metrics"><article class="metric-card"><div class="metric-top"><span>BU AY YANSIMA</span><span class="metric-icon purple">▤</span></div><div class="metric-value">86 <span class="metric-change positive">↗ 12.4%</span></div><div class="metric-foot"><span>Geçen aya göre</span><strong>+11 haber</strong></div></article><article class="metric-card"><div class="metric-top"><span>TOPLAM ERİŞİM</span><span class="metric-icon blue">◌</span></div><div class="metric-value">1.8M</div><div class="metric-foot"><span>Earned media</span><strong>+22%</strong></div></article><article class="metric-card"><div class="metric-top"><span>OLUMLU TON</span><span class="metric-icon green">♡</span></div><div class="metric-value">%78</div><div class="metric-foot"><span>Olumlu haber oranı</span><strong>↗ 8.2%</strong></div></article><article class="metric-card"><div class="metric-top"><span>TAKİP EDİLEN KAYNAK</span><span class="metric-icon orange">◎</span></div><div class="metric-value">142</div><div class="metric-foot"><span>Yayın ve platform</span><strong>18 yeni</strong></div></article></div><section class="panel press-list-panel"><div class="panel-heading"><div><p class="panel-kicker">SON YANSIMALAR</p><h2>Marka haberleri</h2></div><select class="select-filter" id="press-brand-filter" aria-label="Marka seç"><option value="">Tüm markalar</option><option>Nova Teknoloji</option><option>Fora Coffee</option><option>Vera Organics</option><option>Arvo Studio</option></select></div><div class="press-list"><article class="press-row"><span class="mention-logo logo-ek">EK</span><div class="press-headline"><strong>Nova, yeni nesil mobil deneyimini tanıttı</strong><p>Ekonomist · Teknoloji · 34 dk önce</p></div><span class="reach-label">Erişim <strong>284K</strong></span><span class="sentiment-pill">↗ Olumlu</span><button class="more-button">···</button></article><article class="press-row"><span class="mention-logo logo-web">W</span><div class="press-headline"><strong>Fora Coffee'den sürdürülebilir paket hamlesi</strong><p>Marketing Türkiye · Gıda & İçecek · 2 saat önce</p></div><span class="reach-label">Erişim <strong>96K</strong></span><span class="sentiment-pill">↗ Olumlu</span><button class="more-button">···</button></article><article class="press-row"><span class="mention-logo logo-hb">H</span><div class="press-headline"><strong>Yerel markalar global sahnede: Vera Organics</strong><p>Hürriyet · Yaşam · 5 saat önce</p></div><span class="reach-label">Erişim <strong>412K</strong></span><span class="sentiment-pill neutral">— Nötr</span><button class="more-button">···</button></article><article class="press-row"><span class="mention-logo logo-pr">PR</span><div class="press-headline"><strong>Arvo Studio'da tasarım ve teknoloji buluştu</strong><p>Bigumigu · Tasarım · Dün, 16:42</p></div><span class="reach-label">Erişim <strong>68K</strong></span><span class="sentiment-pill">↗ Olumlu</span><button class="more-button">···</button></article></div></section></section>
+
+        <section class="view-panel" data-panel="calendar"><div class="page-title-row"><div><p class="date-line">PLANLA · PAYLAŞ · YAYINLA</p><h1>İçerik takvimi</h1><p class="welcome-copy">Ekibinin iletişim planı. Herkes aynı sayfada, her iş zamanında.</p></div><button class="primary-button" id="add-calendar-event"><span>＋</span> Etkinlik ekle</button></div><section class="panel calendar-panel"><div class="panel-heading"><div><p class="panel-kicker">ARALIK 2026</p><h2>Bu haftanın planı</h2></div><div class="calendar-controls"><button aria-label="Önceki hafta">←</button><button>Bugün</button><button aria-label="Sonraki hafta">→</button></div></div><div class="week-grid"><div class="day-column"><div class="day-heading"><span>PZT</span><strong>14</strong></div><div class="calendar-event event-blue"><b>09:30</b><span>Vera Organics<br>İçerik planı</span></div><div class="calendar-event event-purple"><b>14:00</b><span>Nova<br>Haftalık sync</span></div></div><div class="day-column"><div class="day-heading"><span>SAL</span><strong>15</strong></div><div class="calendar-event event-orange"><b>11:00</b><span>Fora Coffee<br>Reels çekimi</span></div></div><div class="day-column"><div class="day-heading"><span>ÇAR</span><strong>16</strong></div><div class="calendar-event event-green"><b>10:00</b><span>Arvo Studio<br>Basın bülteni</span></div><div class="calendar-event event-purple"><b>15:30</b><span>Vera Organics<br>Onay toplantısı</span></div></div><div class="day-column today-column"><div class="day-heading"><span>PER</span><strong>17</strong><i>BUGÜN</i></div><div class="calendar-event event-purple"><b>10:30</b><span>Nova<br>Bülten gönderimi</span></div><div class="calendar-event event-orange"><b>13:00</b><span>Fora Coffee<br>İçerik onayı</span></div><div class="calendar-event event-blue"><b>15:30</b><span>Arvo Studio<br>Medya buluşması</span></div></div><div class="day-column"><div class="day-heading"><span>CUM</span><strong>18</strong></div><div class="calendar-event event-green"><b>09:00</b><span>Vera Organics<br>Aylık rapor</span></div><div class="calendar-event event-blue"><b>14:30</b><span>Nova<br>Influencer brief</span></div></div><div class="day-column"><div class="day-heading"><span>CMT</span><strong>19</strong></div></div><div class="day-column"><div class="day-heading"><span>PAZ</span><strong>20</strong></div></div></div><div class="calendar-legend"><span><i class="legend-purple"></i>Basın & PR</span><span><i class="legend-orange"></i>Sosyal medya</span><span><i class="legend-blue"></i>Etkinlik</span><span><i class="legend-green"></i>Raporlama</span></div></section></section>
+
+        <section class="view-panel" data-panel="media"><div class="page-title-row"><div><p class="date-line">İLİŞKİLERİNİ GÜÇLENDİR</p><h1>Medya rehberi</h1><p class="welcome-copy">Gazeteciler, içerik üreticileri ve yayınlarla kurduğun ilişkiler.</p></div><button class="primary-button" id="add-contact"><span>＋</span> Yeni kişi ekle</button></div><div class="media-filters"><label class="directory-search">⌕ <input id="media-search" type="search" placeholder="İsim, yayın veya uzmanlık ara..."></label><select class="select-filter" id="contact-category-filter"><option value="">Tüm kategoriler</option><option>Gazeteci</option><option>Editör</option><option>İçerik üreticisi</option><option>Yayın</option></select><select class="select-filter" id="contact-topic-filter"><option value="">Tüm konular</option><option>Teknoloji</option><option>Yaşam</option><option>Gıda & İçecek</option><option>Tasarım</option><option>Pazarlama</option></select><button class="filter-toggle" aria-expanded="false">☷ Filtreler</button><div class="extra-filters" hidden><label>İlişki durumu<select id="contact-relation-filter"><option value="">Tüm ilişkiler</option><option>Güçlü ilişki</option><option>Düzenli iletişim</option><option>Yeni tanışıldı</option></select></label><button type="button" class="clear-contact-filters">Filtreleri temizle</button></div></div><section class="panel media-panel"><div class="table-wrap"><table><thead><tr><th>İSİM / YAYIN</th><th>KATEGORİ</th><th>UZMANLIK</th><th>SON İLETİŞİM</th><th>İLİŞKİ DURUMU</th><th></th></tr></thead><tbody id="media-table-body"></tbody></table></div></section></section>
+
+        <section class="view-panel" data-panel="reports"><div class="page-title-row"><div><p class="date-line">ÖLÇ · ANLA · GELİŞTİR</p><h1>Raporlar</h1><p class="welcome-copy">İletişim çalışmalarının etkisini net ve anlaşılır verilerle gör.</p></div><button class="primary-button" id="export-report"><span>↓</span> Raporu indir</button></div><div class="metric-grid compact-metrics"><article class="metric-card"><div class="metric-top"><span>TOPLAM ERİŞİM</span><span class="metric-icon purple">◌</span></div><div class="metric-value">2.4M</div><div class="metric-foot"><span>Bu dönem</span><strong>↗ %18,6</strong></div></article><article class="metric-card"><div class="metric-top"><span>ETKİLEŞİM ORANI</span><span class="metric-icon blue">♡</span></div><div class="metric-value">%6,8</div><div class="metric-foot"><span>Sektör ortalaması %4,2</span><strong>↗ +2,6</strong></div></article><article class="metric-card"><div class="metric-top"><span>KAZANILAN MEDYA</span><span class="metric-icon green">▤</span></div><div class="metric-value">₺860K</div><div class="metric-foot"><span>EMV karşılığı</span><strong>↗ %24</strong></div></article><article class="metric-card"><div class="metric-top"><span>YAYIN DEĞERİ</span><span class="metric-icon orange">↗</span></div><div class="metric-value">4.8×</div><div class="metric-foot"><span>Yatırım getirisi</span><strong>Hedef 4×</strong></div></article></div><section class="panel report-panel"><div class="panel-heading"><div><p class="panel-kicker">KAMPANYA PERFORMANSI</p><h2>Öne çıkan sonuçlar</h2></div><select class="select-filter" id="report-period"><option value="30">Son 30 gün</option><option value="90">Son 90 gün</option><option value="year">Bu yıl</option></select></div><div class="report-bars"><div><span>Nova Teknoloji</span><div><i style="width:91%"></i></div><b>91%</b></div><div><span>Fora Coffee</span><div><i style="width:78%"></i></div><b>78%</b></div><div><span>Vera Organics</span><div><i style="width:72%"></i></div><b>72%</b></div><div><span>Arvo Studio</span><div><i style="width:64%"></i></div><b>64%</b></div></div></section></section>
+
+        <section class="view-panel" data-panel="settings"><div class="page-title-row"><div><p class="date-line">ÇALIŞMA ALANI</p><h1>Ayarlar</h1><p class="welcome-copy">Ajans çalışma alanını ve tercihlerini yönet.</p></div></div><section class="panel settings-panel"><h2>Çalışma alanı bilgileri</h2><label>Ajans adı<input id="workspace-name" value="Privora İletişim"></label><label>Varsayılan dil<select><option>Türkçe</option></select></label><button class="primary-button save-settings">Değişiklikleri kaydet</button></section></section>
+        <section class="view-panel" data-panel="help"><div class="page-title-row"><div><p class="date-line">BURADAYIZ</p><h1>Nasıl yardımcı olabiliriz?</h1><p class="welcome-copy">Privora'yı daha verimli kullanmak için doğru yerdesin.</p></div></div><section class="help-cards"><button><span>◉</span><strong>Kampanyalar nasıl yönetilir?</strong><small>Projelerini oluştur, ekip arkadaşlarını ekle.</small></button><button><span>▤</span><strong>Basın takibi nasıl çalışır?</strong><small>Marka haberlerini tek ekranda izle.</small></button><button><span>▥</span><strong>Raporlar nasıl hazırlanır?</strong><small>Performansı ölç ve paylaşılabilir raporlar oluştur.</small></button></section></section>
+        <section class="view-panel" data-panel="about">
+          <section class="about-hero">
+            <div class="about-hero-copy">
+              <p class="about-eyebrow"><span></span> PRIVORA İLETİŞİM MASASI · HAKKINDA</p>
+              <h1 id="about-heading">İyi iletişim,<br><em>yarını şekillendirir.</em></h1>
+              <p>Privora; halkla ilişkiler, reklam ve marka iletişimi çalışmalarını tek bir yerde planlamak, yürütmek ve anlamlandırmak için tasarlanmış bir çalışma alanı.</p>
+              <div class="about-hero-actions">
+                <button class="primary-button" data-view-link="campaigns">Çalışma alanını keşfet <span>→</span></button>
+                <button class="about-text-link" data-view-link="help">Yardım merkezine git <span>↗</span></button>
+              </div>
+            </div>
+            <div class="about-emblem" aria-hidden="true">
+              <span class="about-emblem-orbit"></span>
+              <span class="about-emblem-letter">P.</span>
+              <span class="about-emblem-caption">FİKİRDEN<br>ETKİYE</span>
+              <span class="about-emblem-index">01 — 04</span>
+            </div>
+          </section>
+
+          <section class="about-intro-grid">
+            <article class="panel about-story">
+              <p class="panel-kicker">BİZ NEYİ AMAÇLIYORUZ?</p>
+              <h2>İletişim işlerini dağınık ekranlardan çıkarıp ortak bir hikâyeye dönüştürmek.</h2>
+              <p>Bir marka için doğru mesajı bulmak; araştırma, yaratıcı fikir, güçlü ilişkiler, zamanlama ve ölçümün birlikte çalışmasını gerektirir. Privora, bu adımları görünür ve takip edilebilir kılar.</p>
+              <p>Burada kampanya fikirleri görev planlarına, medya ilişkileri düzenli bir rehbere, yayınlar izlenebilir bir akışa, sonuçlar ise ekipçe konuşulabilir raporlara dönüşür.</p>
+            </article>
+            <aside class="about-quote">
+              <span class="about-quote-mark">“</span>
+              <p>Her güçlü marka hikâyesi, doğru kişiye doğru zamanda ulaşan anlamlı bir fikirle başlar.</p>
+              <span class="about-quote-label">PRIVORA'NIN YAKLAŞIMI</span>
+              <span class="about-quote-rule"></span>
+            </aside>
+          </section>
+
+          <section class="about-section">
+            <div class="about-section-heading">
+              <div><p class="panel-kicker">TEK ÇALIŞMA ALANI · BİRDEN ÇOK UZMANLIK</p><h2>İletişimin tüm halkaları</h2></div>
+              <p>Stratejiden ölçüme, her iş aynı hedefin etrafında birleşir.</p>
+            </div>
+            <div class="about-service-grid">
+              <article class="panel about-service-card"><span class="about-card-number">01</span><span class="about-service-icon">⌕</span><h3>Strateji ve içgörü</h3><p>Marka hedeflerini, hedef kitleyi ve gündemi anlamlandır. İletişim hedefini, ana mesajları ve başarı ölçütlerini belirginleştir.</p><button data-view-link="campaigns">Kampanyalara göz at <span>→</span></button></article>
+              <article class="panel about-service-card"><span class="about-card-number">02</span><span class="about-service-icon">▤</span><h3>Halkla ilişkiler</h3><p>Medya ilişkilerini düzenle; yayınları, gazetecileri ve içerik üreticilerini konu uzmanlıklarıyla birlikte takip et.</p><button data-view-link="media">Medya rehberini gör <span>→</span></button></article>
+              <article class="panel about-service-card"><span class="about-card-number">03</span><span class="about-service-icon">✳</span><h3>Reklam ve içerik</h3><p>Yaratıcı fikirleri kanallara uyarla. Kampanya içeriklerini, yayın tarihlerini ve ekip işlerini aynı takvimde koordine et.</p><button data-view-link="calendar">İçerik takvimini aç <span>→</span></button></article>
+              <article class="panel about-service-card"><span class="about-card-number">04</span><span class="about-service-icon">↗</span><h3>Ölçüm ve öğrenme</h3><p>Basın yansımalarını ve kampanya performansını izle. Bulguları bir sonraki iletişim kararına dönüştür.</p><button data-view-link="reports">Raporları incele <span>→</span></button></article>
+            </div>
+          </section>
+
+          <section class="panel about-process">
+            <div class="about-section-heading">
+              <div><p class="panel-kicker">BİR FİKİR NASIL ETKİYE DÖNÜŞÜR?</p><h2>Basit, şeffaf, takip edilebilir</h2></div>
+              <p>Her aşama bir sonrakine bağlanır; ekip neyin neden yapıldığını bilir.</p>
+            </div>
+            <div class="about-process-grid">
+              <article><span>01</span><h3>Dinle ve keşfet</h3><p>Marka ihtiyacını, hedef kitleyi, kategoriyi ve gündemi tanımla. Sorunu doğru çerçevele.</p><small>ÇIKTI · İLETİŞİM İHTİYACI</small></article>
+              <article><span>02</span><h3>Yönünü belirle</h3><p>Hedefleri, ana mesajı, kanalları ve başarı göstergelerini ortak bir planda buluştur.</p><small>ÇIKTI · STRATEJİ VE BRİF</small></article>
+              <article><span>03</span><h3>Üret ve hayata geçir</h3><p>İçerikleri hazırla, paydaşlarla koordine et ve işleri yayın takvimine göre tamamla.</p><small>ÇIKTI · KAMPANYA VE İÇERİK</small></article>
+              <article><span>04</span><h3>Ölç ve geliştir</h3><p>Yansımaları, erişimi ve etkileşimi değerlendir; öğrendiklerini sonraki çalışmaya taşı.</p><small>ÇIKTI · RAPOR VE ÖĞRENİM</small></article>
+            </div>
+          </section>
+
+          <section class="about-values-grid">
+            <article class="panel about-value-card"><p class="panel-kicker">01 · AÇIKLIK</p><h3>Ne yaptığımız belli olsun.</h3><p>Hedef, sorumlu, zamanlama ve sonuçlar mümkün olduğunca anlaşılır ve görünür tutulur.</p></article>
+            <article class="panel about-value-card"><p class="panel-kicker">02 · TUTARLILIK</p><h3>Her kanal aynı hikâyeyi anlatsın.</h3><p>Basın, dijital içerik ve reklam çalışmaları markanın amacıyla aynı çizgide buluşur.</p></article>
+            <article class="panel about-value-card"><p class="panel-kicker">03 · ÖĞRENME</p><h3>Her sonuç yeni bir başlangıçtır.</h3><p>Ölçüm yalnızca raporlamak için değil, daha iyi kararlar almak için kullanılır.</p></article>
+          </section>
+
+          <section class="about-demo-note">
+            <span class="about-demo-icon">i</span>
+            <div><strong>Bu alan bir ürün demosudur</strong><p>Ekranlarda görünen kampanyalar, kişi kayıtları, medya haberleri ve performans rakamları örnek içeriktir; gerçek müşteri verisi veya doğrulanmış şirket sonucu değildir. Bu sürümde kayıtlar çoğunlukla tarayıcıda tutulur; ekipler arası gerçek zamanlı kullanım için sunucu bağlantısı gerekir.</p></div>
+            <button data-view-link="settings">Çalışma alanı ayarları <span>→</span></button>
+          </section>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="notification-popover"><div class="popover-heading"><strong>Bildirimler</strong><button class="close-notifications">×</button></div><article><i class="notice-dot purple-dot"></i><div><strong>Yeni medya yansıması</strong><p>Nova Teknoloji, Ekonomist'te yer aldı.</p><small>34 dakika önce</small></div></article><article><i class="notice-dot orange-dot"></i><div><strong>İçerik onayı bekleniyor</strong><p>Fora Coffee kampanyasında 2 içerik onayda.</p><small>1 saat önce</small></div></article><article><i class="notice-dot blue-dot"></i><div><strong>Haftalık rapor hazır</strong><p>Vera Organics raporu görüntülenmeye hazır.</p><small>3 saat önce</small></div></article><button class="mark-read">Tümünü okundu işaretle</button></div>
+  <div class="modal-backdrop"></div>
+  <section class="campaign-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head"><div><p class="panel-kicker">YENİ PROJE OLUŞTUR</p><h2 id="modal-title">Yeni kampanya</h2></div><button class="modal-close" aria-label="Pencereyi kapat">×</button></div>
+    <form id="campaign-form">
+      <label>Kampanya adı<input name="name" required placeholder="Örn. Yaz lansmanı 2027"></label>
+      <div class="form-row"><label>Müşteri<input name="client" required placeholder="Marka adı"></label><label>Kanal<select name="channel"><option>Basın & PR</option><option>Sosyal medya</option><option>Dijital reklam</option><option>Etkinlik</option></select></label></div>
+      <div class="form-row"><label>Başlangıç tarihi<input name="date" type="date" required></label><label>Durum<select name="status"><option>Planlanıyor</option><option>Devam ediyor</option></select></label></div>
+      <label>Kampanya hedefi<textarea name="goal" rows="3" placeholder="Bu kampanyayla neyi başarmak istiyorsunuz?"></textarea></label>
+      <div class="modal-actions"><button type="button" class="cancel-modal">Vazgeç</button><button class="primary-button" type="submit">Kampanyayı oluştur <span>→</span></button></div>
+    </form>
+  </section>
+  <div class="auth-backdrop"></div>
+  <section class="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title" aria-hidden="true">
+    <div class="auth-modal-head">
+      <a class="brand auth-brand" href="#" aria-label="Privora"><span class="brand-mark">P.</span><span class="brand-name">Privora<span>Her şeyin kontrolü tek merkezde</span></span></a>
+      <button class="auth-close" aria-label="Hesap penceresini kapat">×</button>
+    </div>
+    <div class="auth-intro"><p class="panel-kicker">PRIVORA EKİBİNE KATIL</p><h2 id="account-modal-title">İletişimin geleceği,<br><em>seninle başlar.</em></h2><p>Hesabını oluştur, çalışma alanına kendi profilinle katıl.</p></div>
+    <div class="auth-tabs" role="tablist" aria-label="Hesap işlemi">
+      <button type="button" class="auth-tab active" role="tab" aria-selected="true" data-auth-tab="login">Giriş yap</button>
+      <button type="button" class="auth-tab" role="tab" aria-selected="false" data-auth-tab="signup">Hesap oluştur</button>
+    </div>
+    <form class="auth-form active" id="login-form">
+      <label>E-posta adresi<input name="email" type="email" autocomplete="email" required placeholder="ornek@privora.com"></label>
+      <label>Şifre<input name="password" type="password" autocomplete="current-password" required placeholder="Şifreni gir"></label>
+      <button class="primary-button auth-submit" type="submit">Giriş yap <span>→</span></button>
+    </form>
+    <form class="auth-form" id="signup-form">
+      <label>Ad soyad<input name="name" autocomplete="name" required minlength="2" placeholder="Adın ve soyadın"></label>
+      <label>E-posta adresi<input name="email" type="email" autocomplete="email" required placeholder="ornek@privora.com"></label>
+      <label>Görevin<select name="role"><option>İletişim Uzmanı</option><option>Halkla İlişkiler Uzmanı</option><option>Reklam Yöneticisi</option><option>İçerik Üreticisi</option><option>İletişim Direktörü</option></select></label>
+      <div class="auth-password-row"><label>Şifre<input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="En az 8 karakter"></label><label>Şifreyi doğrula<input name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Şifreni tekrar gir"></label></div>
+      <button class="primary-button auth-submit" type="submit">Hesabını oluştur <span>→</span></button>
+    </form>
+    <div class="account-session" hidden><span class="session-avatar">DT</span><strong class="session-name">Dila Torunoğlu</strong><span class="session-email">dila@privora.com</span><span class="session-role">İletişim Direktörü</span><button type="button" class="sign-out-button">Oturumu kapat</button></div>
+    <p class="auth-demo-note"><span>ⓘ</span> Demo hesapları yalnızca bu tarayıcıda saklanır. Gerçek kullanıcı hesapları için sunucu bağlantısı gerekir.</p>
+  </section>
+  <div class="utility-backdrop"></div>
+  <section class="utility-modal" role="dialog" aria-modal="true" aria-labelledby="utility-title" aria-hidden="true">
+    <div class="utility-heading"><div><p class="panel-kicker" id="utility-kicker">PRIVORA</p><h2 id="utility-title"></h2></div><button class="utility-close" aria-label="Pencereyi kapat">×</button></div>
+    <div class="utility-content" id="utility-content"></div>
+    <div class="utility-actions" id="utility-actions"></div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
